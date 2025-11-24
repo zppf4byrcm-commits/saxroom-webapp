@@ -1,1 +1,12 @@
-body{background:#000;color:#fff;font-family:Inter,sans-serif;}
+
+body{margin:0;background:#000;color:#fff;font-family:-apple-system,Inter,sans-serif;}
+.header{position:relative;height:260px;}
+.header-img{width:100%;height:260px;object-fit:cover;}
+.header-overlay{position:absolute;top:0;left:0;width:100%;height:100%;
+background:linear-gradient(to bottom,rgba(0,0,0,0.1),#000);}
+.header-title{position:absolute;bottom:60px;left:20px;font-size:36px;color:#d4af37;}
+.header-sub{position:absolute;bottom:30px;left:20px;font-size:16px;color:#fff;}
+.content{padding:20px;}
+.section-title{color:#d4af37;margin-bottom:10px;}
+.card{background:#111;border-radius:12px;padding:15px;margin-top:15px;}
+.card a{text-decoration:none;color:#fff;font-size:18px;}
